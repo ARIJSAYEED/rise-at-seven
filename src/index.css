@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap');
+
+@import "tailwindcss";
+@import "daisyui/daisyui.css";
+
+/* similar fonts - manrope, inter, tight, almarai, geist  */
+
+body {
+  font-family: "Almarai", sans-serif;
+  letter-spacing: -0.5px;
+}
+
+.swiper-wrapper {
+  transition-timing-function: linear !important;
+}
